@@ -1,0 +1,12 @@
+{
+  "name": "project12-c",
+  "version": "1.0.0",
+  "description": "Фінальний проєкт модуля 1 — Адаптивна верстка портфоліо за макетом Figma",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --no-source-map",
+    "sass:watch": "sass scss/main.scss css/main.css --watch --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}
