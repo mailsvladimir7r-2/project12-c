@@ -2,7 +2,7 @@
 
 Підсумковий вебпроєкт модуля 1. Розкладку реалізовано за допомогою Flexbox та CSS Grid із `gap`, потрібні стилі організовано у SCSS-модулі.
 
-**Публічна версія (GitHub Pages):** [Відкрити сайт]([https://mailsvladimir7r-2.github.io/project12-c/)
+**Публічна версія (GitHub Pages):** [Відкрити сайт][https://mailsvladimir7r-2.github.io/project12-c/](https://mailsvladimir7r-2.github.io/project12-c/)
 
 ## Мета проєкту
 Створити семантичний, доступний та повністю адаптивний вебсайт за макетом Figma з використанням сучасних підходів до організації стилів (модульний SCSS, BEM, CSS Custom Properties) та контролю версій у Git.
